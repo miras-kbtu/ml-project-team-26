@@ -1,0 +1,5 @@
+,age,workclass,education-num,marital-status,occupation,relationship,race,sex,capital-gain,capital-loss,hours-per-week,native-country,proba
+35620,22,Private,10,Never-married,Sales,Not-in-family,White,Male,0,0,25,United-States,0.0016147816
+40281,23,Private,10,Never-married,Craft-repair,Own-child,Asian-Pac-Islander,Male,0,0,40,,0.003608875
+30227,52,Private,10,Divorced,Sales,Other-relative,White,Female,0,0,20,United-States,0.0063208365
+26492,26,Private,13,Never-married,Adm-clerical,Own-child,White,Female,0,0,40,United-States,0.007107511
