@@ -27,15 +27,15 @@ Rehearse with a timer at least twice.
 
 Open the URL on the slide (log in is not needed). Before the presentation: open the app once, so that it is awake.
 
-1. The example selector is on "Example 1: high-income profile". Say: 40-year-old married professional with 15 years of education. XGBoost: **83.5%**. Read the waterfall: education adds most (+1.57), then marriage (+0.70), the job (+0.42).
-2. Choose "Example 2: married clerk with high income". XGBoost: **28.9%**, the model misses her. Say: marriage pushes up, but the clerk job, no capital gain and age keep her below 50%. Only 14% of clerks earn more than 50K.
+1. The example selector is on "Example A: 40, married, Prof-school (the model is right)". Say: 40-year-old married professional with 15 years of education. XGBoost: **83.5%**. Read the waterfall: education adds most (+1.57), then marriage (+0.70), the job (+0.42).
+2. Choose "Example B: 32, married clerk (the model misses her)". XGBoost: **28.9%**, the model misses her. Say: marriage pushes up, but race, age and no capital gain keep her below 50%. Only 14% of clerks earn more than 50K.
 3. Set **Capital gain** to 8000. The probability jumps to **99.8%**. Say: a capital gain above 7,000 is almost always a high earner in this data, which is the shape that logistic regression cannot follow with a straight line.
-4. If time is left (not planned): change **Education** to HS-grad in Example 1, the probability falls to **35.3%**.
+4. If time is left (not planned): change **Education** to HS-grad in Example A, the probability falls to **35.3%**.
 5. Point to the SHAP waterfall: red pushes towards >50K, blue towards <=50K, one bar per feature.
 
 Backup plan, in this order:
 - The app is slow: wait 20 seconds, it may be starting up.
-- The app does not open: open `backup/demo_backup.html` (offline, same five cases with the same numbers) and tell the audience that it is the saved output of the app. The rubric deducts only 5 points for an HTML backup, and 20 for a screenshot, so never show a plain screenshot.
+- The app does not open: open `backup/app_backup.html` (offline, three cases with the same numbers: A, B and B with capital gain 8,000) and tell the audience that it is the saved output of the app. The rubric deducts only 5 points for an HTML backup, and 20 for a screenshot, so never show a plain screenshot.
 - Test the backup file on the presentation computer before the day.
 
 ## Questions and answers (any of you may be asked, learn all of them)
@@ -77,8 +77,8 @@ Backup plan, in this order:
 ## Checklist before the presentation
 
 - [ ] The app opens from another computer and another network (phone with mobile data), without login.
-- [ ] `backup/demo_backup.html` opens on the presentation computer.
-- [ ] The URL on slides 1 and 9 is https://team-26.streamlit.app/ (already built in).
+- [ ] `backup/app_backup.html` opens on the presentation computer.
+- [ ] The URL on slides 1, 9 and 11 is https://team26-income.streamlit.app/ (already built in).
 - [ ] Each of you rehearsed your part with a timer, total under 8 minutes.
 - [ ] Slides submitted as PDF and pptx: `team26_Week4_Slides.pdf` and `team26_Week4_Slides.pptx`.
 - [ ] Everybody can answer the questions above without notes.
