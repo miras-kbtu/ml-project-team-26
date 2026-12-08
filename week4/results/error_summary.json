@@ -1,0 +1,9 @@
+{
+  "test_rows": 9758,
+  "FN": 756,
+  "FP": 421,
+  "recall_married": 0.7141429285357321,
+  "recall_not_married": 0.4507462686567164,
+  "confident_errors_p_lt_0.1_FN": 96,
+  "confident_errors_p_gt_0.9_FP": 5
+}

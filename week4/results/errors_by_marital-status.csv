@@ -1,0 +1,8 @@
+marital-status,rows,positives,FN,FP,share of >50K,recall,FP rate,share of rows
+Divorced,1338,132,74,7,0.099,0.439,0.006,0.137
+Married-AF-spouse,8,2,1,1,0.25,0.5,0.167,0.001
+Married-civ-spouse,4472,2001,572,408,0.447,0.714,0.165,0.458
+Married-spouse-absent,124,10,4,1,0.081,0.6,0.009,0.013
+Never-married,3163,138,72,4,0.044,0.478,0.001,0.324
+Separated,329,25,15,0,0.076,0.4,0.0,0.034
+Widowed,324,28,18,0,0.086,0.357,0.0,0.033

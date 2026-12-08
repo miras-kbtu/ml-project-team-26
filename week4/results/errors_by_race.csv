@@ -1,0 +1,6 @@
+race,rows,positives,FN,FP,share of >50K,recall,FP rate,share of rows
+Amer-Indian-Eskimo,94,13,5,2,0.138,0.615,0.025,0.01
+Asian-Pac-Islander,311,71,22,24,0.228,0.69,0.1,0.032
+Black,916,113,48,15,0.123,0.575,0.019,0.094
+Other,84,10,3,1,0.119,0.7,0.014,0.009
+White,8353,2129,678,379,0.255,0.682,0.061,0.856

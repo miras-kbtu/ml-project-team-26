@@ -1,0 +1,3 @@
+sex,rows,positives,FN,FP,share of >50K,recall,FP rate,share of rows
+Female,3326,383,168,43,0.115,0.561,0.015,0.341
+Male,6432,1953,588,378,0.304,0.699,0.084,0.659

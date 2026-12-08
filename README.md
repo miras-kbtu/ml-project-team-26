@@ -19,6 +19,8 @@ Research question: how many pairwise interactions (ranked by XGBoost SHAP intera
 - `src/pairs.py` - `ShapPairs`, the Pipeline step that adds the top-k feature pairs ranked by XGBoost SHAP interaction values
 - `team26_Week2_FeatureEngineering.ipynb` and `.pdf` - week 2
 - `team26_Week3_Modelling.ipynb` and `.pdf` - week 3 (models, tuning, SHAP, research question)
+- `team26_Week4_Results.ipynb` - week 4 check of the ablation, error analysis and SHAP
+- `week4/` - week 4 report, slides, speeches, experiment script and results
 - `models/` - fitted Pipelines from week 3 for the week 4 app: XGBoost, and the LR + SHAP pairs Pipeline (the grid picked k = 0, so it has no pairs, and C = 30)
 - `app.py` - Streamlit app (week 4): a form with the 12 fields, the probability of >50K from XGBoost and from Logistic Regression, and a SHAP waterfall with one bar per original feature
 - `src/predict.py` - prediction and SHAP explanation for one person, used by the app
@@ -61,7 +63,7 @@ pip install pytest
 python -m pytest tests
 ```
 
-`backup/app_backup.html` has screenshots of the app run locally, for the case the live app does not open. To make it again start `streamlit run app.py` and run `python backup/make_backup.py http://localhost:8501` (it needs `pip install playwright` and `playwright install chromium`).
+`backup/app_backup.html` has screenshots of the live app for the case it does not open. To make it again run `python backup/make_backup.py https://team26-income.streamlit.app/~/+/` (it needs `pip install playwright` and `playwright install chromium`).
 
 ## Split and CV
 
