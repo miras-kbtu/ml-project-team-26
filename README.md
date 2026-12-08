@@ -20,6 +20,10 @@ Research question: how many pairwise interactions (ranked by XGBoost SHAP intera
 - `team26_Week2_FeatureEngineering.ipynb` and `.pdf` - week 2
 - `team26_Week3_Modelling.ipynb` and `.pdf` - week 3 (models, tuning, SHAP, research question)
 - `models/` - fitted Pipelines from week 3 for the week 4 app: XGBoost, and the LR + SHAP pairs Pipeline (the grid picked k = 0, so it has no pairs, and C = 30)
+- `app.py` - Streamlit app (week 4): a form with the 12 fields, the probability of >50K from XGBoost and from Logistic Regression, and a SHAP waterfall with one bar per original feature
+- `src/predict.py` - prediction and SHAP explanation for one person, used by the app
+- `backup/` - `app_backup.html` with screenshots of the app for the case the live app does not open, and the script that makes it
+- `tests/` - unit tests for `src/predict.py` and app tests with Streamlit AppTest
 - `requirements.txt` - package versions
 
 ## Setup
@@ -37,6 +41,27 @@ Run the notebooks from the repo root. The week 2 notebook reads `data/raw/` with
 scikit-learn has to be 1.8 or newer. We use `LogisticRegression(l1_ratio=1)` for L1, and older versions ignore `l1_ratio` without `penalty="elasticnet"`.
 
 The files in `models/` were saved with the versions in `requirements.txt`. Load them with the same versions of scikit-learn and xgboost. `lr_shap_pairs.joblib` uses `ShapPairs` from `src/pairs.py`, so load it from the repo root (or with the repo root on the Python path).
+
+## App
+
+Live app: https://team26-income.streamlit.app/
+
+Run it locally from the repo root:
+
+```bash
+streamlit run app.py
+```
+
+The app is deployed on Streamlit Community Cloud from a fork of this repository (branch `main`, main file `app.py`, Python 3.12 in the advanced settings). The fork is synced after each merge into `main`.
+
+Tests (pytest is not in `requirements.txt`):
+
+```bash
+pip install pytest
+python -m pytest tests
+```
+
+`backup/app_backup.html` has screenshots of the app run locally, for the case the live app does not open. To make it again start `streamlit run app.py` and run `python backup/make_backup.py http://localhost:8501` (it needs `pip install playwright` and `playwright install chromium`).
 
 ## Split and CV
 
