@@ -19,6 +19,8 @@ Research question: how many pairwise interactions (ranked by XGBoost SHAP intera
 - `src/pairs.py` - `ShapPairs`, the Pipeline step that adds the top-k feature pairs ranked by XGBoost SHAP interaction values
 - `team26_Week2_FeatureEngineering.ipynb` and `.pdf` - week 2
 - `team26_Week3_Modelling.ipynb` and `.pdf` - week 3 (models, tuning, SHAP, research question)
+- `team26_Week4_Results.ipynb` - week 4 check of the ablation, error analysis and SHAP
+- `week4/` - week 4 report, slides, speeches, experiment script and results
 - `models/` - fitted Pipelines from week 3 for the week 4 app: XGBoost, and the LR + SHAP pairs Pipeline (the grid picked k = 0, so it has no pairs, and C = 30)
 - `app.py` - Streamlit app (week 4): a form with the 12 fields, the probability of >50K from XGBoost and from Logistic Regression, and a SHAP waterfall with one bar per original feature
 - `src/predict.py` - prediction and SHAP explanation for one person, used by the app
