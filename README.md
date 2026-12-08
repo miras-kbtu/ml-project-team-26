@@ -15,11 +15,16 @@ Research question: how many pairwise interactions (ranked by XGBoost SHAP intera
 ## Files
 
 - `data/raw/` - UCI Adult files
-- `src/data.py` - data loading, train/test split and CV setup used by all notebooks
+- `src/data.py` - data loading, train/test split and CV setup (the same split as in week 2), used by the week 3 notebook and later by the app
+- `src/pairs.py` - `ShapPairs`, the Pipeline step that adds the top-k feature pairs ranked by XGBoost SHAP interaction values
 - `team26_Week2_FeatureEngineering.ipynb` and `.pdf` - week 2
+- `team26_Week3_Modelling.ipynb` and `.pdf` - week 3 (models, tuning, SHAP, research question)
+- `models/` - fitted Pipelines from week 3 for the week 4 app: XGBoost, and the LR + SHAP pairs Pipeline (the grid picked k = 0, so it has no pairs, and C = 30)
 - `requirements.txt` - package versions
 
 ## Setup
+
+Python 3.12.
 
 ```bash
 python -m venv .venv
@@ -27,9 +32,11 @@ source .venv/bin/activate
 pip install -r requirements.txt jupyterlab
 ```
 
-Run the notebooks from the repo root, they read `data/raw/` with relative paths.
+Run the notebooks from the repo root. The week 2 notebook reads `data/raw/` with relative paths. The week 3 notebook imports `src/` and writes `models/`.
 
 scikit-learn has to be 1.8 or newer. We use `LogisticRegression(l1_ratio=1)` for L1, and older versions ignore `l1_ratio` without `penalty="elasticnet"`.
+
+The files in `models/` were saved with the versions in `requirements.txt`. Load them with the same versions of scikit-learn and xgboost. `lr_shap_pairs.joblib` uses `ShapPairs` from `src/pairs.py`, so load it from the repo root (or with the repo root on the Python path).
 
 ## Split and CV
 
