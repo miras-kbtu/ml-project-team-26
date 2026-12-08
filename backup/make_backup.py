@@ -1,7 +1,9 @@
 """Backup for the live demo: screenshots of the running app saved into one HTML file.
 
-Start the app first (streamlit run app.py), then run from the repo root:
-    python backup/make_backup.py http://localhost:8501
+Run from the repo root with the address of the app:
+    python backup/make_backup.py https://team26-income.streamlit.app/~/+/
+Streamlit Cloud shows the app inside a frame. The /~/+/ address opens the app page itself.
+For a local run start streamlit run app.py and use http://localhost:8501.
 It needs playwright (pip install playwright) and Chromium.
 """
 import base64
@@ -54,6 +56,6 @@ OUT.write_text(
     "<style>body{font-family:sans-serif;max-width:1400px;margin:20px auto;padding:0 16px}"
     "img{width:100%;border:1px solid #ccc;margin-bottom:40px}</style></head><body>\n"
     "<h1>Income >50K app, team 26: saved output</h1>\n"
-    "<p>Screenshots of the app run locally (streamlit run app.py), used if the live app does not open.</p>\n"
+    "<p>Screenshots of the deployed app at https://team26-income.streamlit.app/, used if the live app does not open.</p>\n"
     + "\n".join(parts) + "\n</body></html>\n")
 print("saved", OUT)

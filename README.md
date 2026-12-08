@@ -61,7 +61,7 @@ pip install pytest
 python -m pytest tests
 ```
 
-`backup/app_backup.html` has screenshots of the app run locally, for the case the live app does not open. To make it again start `streamlit run app.py` and run `python backup/make_backup.py http://localhost:8501` (it needs `pip install playwright` and `playwright install chromium`).
+`backup/app_backup.html` has screenshots of the live app for the case it does not open. To make it again run `python backup/make_backup.py https://team26-income.streamlit.app/~/+/` (it needs `pip install playwright` and `playwright install chromium`).
 
 ## Split and CV
 
